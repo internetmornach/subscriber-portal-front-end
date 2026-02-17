@@ -1,0 +1,8 @@
+{
+  "name": "SmartWiFi Subscriber Portal",
+  "description": "A comprehensive subscriber-focused captive portal for the SmartWiFi Control System, featuring authentication, plan selection, M-PESA integration, and QoS management.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
